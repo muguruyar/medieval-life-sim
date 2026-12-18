@@ -27,7 +27,8 @@ Bu bir deneme sürümüdür. APK Google Play'den gelmez ve test anahtarıyla imz
 
 ## Kontroller
 
-- Boş bir yere basılı tutup sürükle: yürü.
+- Ekranın sağ alt köşesine basılı tutup sürükle: yürü.
+- Başka bir yerde sürükle: kamerayı çevir. İki parmakla yakınlaştır.
 - Bir yere, kişiye veya tezgâha kısaca dokun: karakter oraya gider.
 - Üstteki defter ilişkileri, pusula haritayı, çark ayarları açar.
 
